@@ -41,7 +41,7 @@ install_singbox() {
     curl -L -o /tmp/sb.tar.gz "$URL"
     tar -xzf /tmp/sb.tar.gz -C /tmp
 
-    mv /tmp/sing-box*/sing-box "$BIN_FILE"
+    install -D /tmp/sing-box*/sing-box "$BIN_FILE"
     chmod +x "$BIN_FILE"
 
     PORT=${1:-$((RANDOM%10000+10000))}
