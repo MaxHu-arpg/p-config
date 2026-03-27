@@ -121,7 +121,7 @@ uninstall_singbox() {
 case "$1" in
     install) install_singbox "$2" ;;
     uninstall) uninstall_singbox ;;
-    restart) rc-service sing-box restart ;;
-    status) rc-service sing-box status ;;
+    restart) systemctl restart sing-box  ;;
+    status) systemctl status sing-box  ;;
     *) echo "用法: $0 {install [端口]|uninstall|restart|status}" ;;
 esac
